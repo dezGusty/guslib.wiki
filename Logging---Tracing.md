@@ -1,4 +1,12 @@
+## Introduction
 Tracing / Logging allows the users of the guslib library to log function calls throughout a code to a file.
+
+## Usage
+The tracing can be started using the macro GSTARTTRACING.
+
+Individual entries can be added using the macro GTRACE.
+
+## Example
 
     // The tracing header.
     #include "guslib/trace/trace.h"
